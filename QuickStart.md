@@ -2,13 +2,10 @@
 
 = With Super Mario 64 =
 
-1 Download the correct version of SEQ64 for your platform, or compile it from source.
-
-1 Run SEQ64.
-
-1 Click ROM > Load... and select your Super Mario 64 ROM. This can be a .z64 (DCBA) or .v64 (BADC) file; if you have a .n64 file, try renaming it to .v64. The RomDesc below has the addresses for the (U) ROM; I don't know if they're different for others, since I only own the US SM64 cartridge.
-
-1 Click RomDesc > Load... and select the RomDesc file, sm64_info.xml.
+    1 Download the correct version of SEQ64 for your platform, or compile it from source.
+    1 Run SEQ64.
+    1 Click ROM > Load... and select your Super Mario 64 ROM. This can be a .z64 (DCBA) or .v64 (BADC) file; if you have a .n64 file, try renaming it to .v64. The RomDesc below has the addresses for the (U) ROM; I don't know if they're different for others, since I only own the US SM64 cartridge.
+    1 Click RomDesc > Load... and select the RomDesc file, sm64_info.xml.
 
 1 In the Known Files box, click on Audiobank Index. The Index Entries box on the right shows all the instrument sets in the game. Select one to edit its name if desired. (Editing the actual Audiobank files is coming soon (a.k.a. in a very long time).)
 1 In the Known Files box, click on Audioseq Index. The Index Entries box on the right shows all the sequences in the game.
