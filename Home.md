@@ -1,1 +1,1 @@
-Welcome to the seq64 wiki!
+See the other Wiki pages in the box on the right.
