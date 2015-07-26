@@ -1,8 +1,8 @@
-## Audioseq File Format =
+## Audioseq File Format
 
 Audioseq is a proprietary format for sequenced music commands, developed by Nintendo in the mid-1990s for their N64 development kits. With minor variations between games, it was used as the primary music format in several first-party N64 games, including Super Mario 64, Mario Kart 64, and the two Zelda games.
 
-### Credits ==
+### Credits
 
 I got started on reversing the Audioseq format based on the work of messiaen
 
@@ -14,7 +14,7 @@ https://sites.google.com/site/deathbasketslair/zelda/ocarina-of-time/sequenced-m
 
 Without their work, I would have not been able to get anywhere with this project; they figured out most of the basic commands.
 
-### Overall Description ==
+### Overall Description
 
 In games that use this format, there is a file in the ROM (called "Audioseq" in the Ocarina of Time Debug ROM, which is where the name came from) containing the data for all the sequences in the game. This file is made up of several sequence files, one per song; and somewhere (either at the beginning of Audioseq, or elsewhere, depending on the game), there is an index of all the sequences with pointers to the start of each sequence and its length, so the single sequence can be copied into RAM at load time. The pointers in the Audioseq Index are relative to the start of Audioseq; the pointers within the sequence files themselves are relative to the individual sequence file (unless noted otherwise, in which case they will be relative to the address of the command after the current command).
 
@@ -37,7 +37,7 @@ Some commands are variable-length; however, the format is unlike that of MIDI. T
 
 Several of the control commands are jump/branch commands, which move the playback head that executes them to another position. However, of special note are the call and loop commands. A call works like in assembly language; the play head jumps to another position, but when it reaches the end of data there, it returns to the command after the call (the return address is saved on a stack 4 entries tall). A loop consists of a loop start and loop end command, with data in between; the data is repeated as many times as are specified in the loop count parameter of the loop start command (there is no offset; a count of 4 will play the data 4 times). This also uses the stack: the address of the command after the loop start is pushed on the stack, as well as the current count value (on a separate stack also of length 4). When the loop end command is reached, the loop-start-address is peeked from the stack and the count is decremented; if the count is zero, the return address is popped. 
 
-### Commands ==
+### Commands
 
 Keep in mind that RomDesc files contain all this information in a (semi-)human-readable format, and can be loaded and edited with seq64.
 
@@ -52,7 +52,7 @@ Key:
   * `var[]`: An array of 8 (or maybe 16?) bytes in the RAM associated with the sequence. The particular functions of each are unknown, but from looking at sequences, sometimes a sequence reads from its contents to determine what section to play, or writes back to it when it has gotten to certain points.
   * Absolute means relative to the beginning of the sequence. Relative means relative to the address of the command after the current one.
 
-#### Control flow commands ===
+#### Control flow commands
 
 ||Cmd||End||DataSrc||DataLen||Description||Seq||Chn||Trk||
 ||F2||--|| || ||Rel Branch on Q < 0||X||X||X||
@@ -77,7 +77,7 @@ Key:
 || || ||Fixed||2||--Absolute Address|| || || ||
 ||FF||--|| || ||End of Data / Return||X||X||X||
 
-#### Control data commands ===
+#### Control data commands
 
 ||Cmd||End||DataSrc||DataLen||Description||Seq||Chn||Trk||
 ||00||0F|| || ||Load an unknown bit from channel C's control RAM to Q||X|| || ||
