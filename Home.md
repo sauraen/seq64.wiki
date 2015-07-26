@@ -1,3 +1,5 @@
 See the other Wiki pages in the box on the right.
 
-[Quickstart](https://github.com/sauraen/seq64/wiki/Home/Quickstart): Quick Start Guide for seq64, using Super Mario 64 and Ocarina of Time as examples.
+[QuickStart](https://github.com/sauraen/seq64/wiki/Home/QuickStart): Quick Start Guide for seq64, using Super Mario 64 and Ocarina of Time as examples.
+[userguide](https://github.com/sauraen/seq64/wiki/userguide): Somewhat longer explanation of some of the features.
+[Audioseq](https://github.com/sauraen/seq64/wiki/Audioseq): Partial explanation of the Audioseq format, especially some of the commands I discovered.
