@@ -43,4 +43,4 @@ Select a command, select one of its parameters, and type in the Value box to edi
 
 ## MIDI File
 
-MIDI export and import are working. For import, optimizing with calls is currently buggy, please deselect it. Loops should work.
+MIDI export and import are working. 
