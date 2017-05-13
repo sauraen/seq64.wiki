@@ -1,5 +1,6 @@
 See the other Wiki pages in the box on the right.
 
-* [QuickStart](https://github.com/sauraen/seq64/wiki/QuickStart): Quick Start Guide for seq64, using Super Mario 64 and Ocarina of Time as examples.
-* [userguide](https://github.com/sauraen/seq64/wiki/userguide): Somewhat longer explanation of some of the features.
-* [Audioseq](https://github.com/sauraen/seq64/wiki/Audioseq): Partial explanation of the Audioseq format, especially some of the commands I discovered.
+* [QuickStart](https://github.com/sauraen/seq64/wiki/QuickStart): Quick Start Guide for exporting and importing MIDIs using SEQ64, using Super Mario 64 and Ocarina of Time as examples.
+* [Bank Editing](https://github.com/sauraen/seq64/wiki/Bank-Editing): Explanation of how to edit banks (instrument sets) with SEQ64.
+* [userguide](https://github.com/sauraen/seq64/wiki/userguide): Somewhat longer (outdated) explanation of some of the features.
+* [Audioseq](https://github.com/sauraen/seq64/wiki/Audioseq): Partial (outdated) explanation of the Audioseq format, especially some of the commands I discovered.
