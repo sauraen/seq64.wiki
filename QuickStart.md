@@ -28,7 +28,6 @@ Quick Start Guide for SEQ64
 1. Make sure the MIDI Global Settings match your MIDI file.
 1. Click Import MIDI and select your MIDI file. The interface will freeze for a few seconds, but the terminal will print out information about its progress on importing. Watch especially for any error messages.
 1. The sequence will be loaded into the Audioseq tab. At the very least, you will have to edit the instrument each channel uses. Click on each sequence section labeled "Chn" and find the Instrument command. Edit the value to the index (usually 0-15) of the desired instrument in the Audiobank file you will use with this sequence.
-1. Unless you have included a SYSEX master volume command at the beginning of your MIDI, you will need to add a Master Volume command to the sequence or else it will usually be silent. Go to the first section (sequence header) and find the first Timestamp command. From the box below the list of commands, choose Master Volume and click Add. Edit the value of this command to be about 0x50 - 0x58.
 1. Note the sequence length shown at the top of the Audioseq tab. Go back to the Files Tab and choose an existing sequence that's at least that long. Click Save Sequence to save over that sequence.
 1. Select the appropriate instrument set by choosing the index from the list below (usually there's only one instrument set per sequence) and then changing it to the desired instrument set with the combo box below that.
 1. Save the ROM (preferably make a backup copy first...)
