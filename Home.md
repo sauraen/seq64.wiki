@@ -4,3 +4,4 @@ See the other Wiki pages in the box on the right.
 * [Bank Editing](https://github.com/sauraen/seq64/wiki/Bank-Editing): Explanation of how to edit banks (instrument sets) with SEQ64.
 * [userguide](https://github.com/sauraen/seq64/wiki/userguide): Somewhat longer (outdated) explanation of some of the features.
 * [Audioseq](https://github.com/sauraen/seq64/wiki/Audioseq): Partial (outdated) explanation of the Audioseq format, especially some of the commands I discovered.
+* [Looping](https://github.com/sauraen/seq64/wiki/Looping): Customizing or deleting loops from your songs.
