@@ -2,6 +2,12 @@
 
 Please check `seq64_console --help` for the latest version of this info.
 
+## Examples
+
+`./seq64_console --abi=zelda --in=path/to/song.com --out=path/to/song.mid --smartloop=false --mutebhv=0x60`
+
+`./seq64_console abi=1 in=path/to/sfx.mus out=path/to/sfx.com`
+
 ## Argument format info
 
 - Arguments look like key=value or -key=value or --key=value.
