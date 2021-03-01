@@ -1,6 +1,6 @@
 All of these pages are linked in the box to the right.
 
-* Building SEQ64 From Source
+* [Building SEQ64 From Source](https://github.com/sauraen/seq64/wiki/Build)
 * Integrating SEQ64 into your Romhack or Decomp
 * Command-Line API
 
