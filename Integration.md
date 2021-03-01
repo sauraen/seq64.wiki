@@ -24,7 +24,7 @@ cmake -S tools/seq64 -B tools/seq64/build
 make -C tools/seq64/build
 ```
 
-## Community vs. Canon
+## Music Macro Language Dialects
 
 The history of N64 Music Macro Language development goes roughly like this:
 1. Early era, roughly 2007-2013. Basic parts of the Audioseq and Audiobank formats were reverse engineered by Deathbasket and SubDrag. MIDI export was not possible as not enough commands were understood yet, but a bare-bones, one-note-per-channel MIDI importer was produced.
