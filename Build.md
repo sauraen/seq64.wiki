@@ -4,6 +4,8 @@
 
 # Linux or WSL
 
+Whether the GUI version is built or not is automatically detected based on whether you're running an X server, so on WSL only the console version will be built.
+
 ## Prerequisites
 
 For WSL or Linux command-line version only, the only prerequisites are `build-essential` and modern CMake (>= 3.12) (which itself depends on `libssl-dev`). The version of CMake in the Debian repos is several years old, so you'll need to get CMake from [https://cmake.org].
