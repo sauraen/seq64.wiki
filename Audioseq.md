@@ -1,3 +1,5 @@
+# This is an old wiki page for SEQ64 V1.
+
 ## Audioseq File Format
 
 Audioseq is a proprietary format for sequenced music commands, developed by Nintendo in the mid-1990s for their N64 development kits. With minor variations between games, it was used as the primary music format in several first-party N64 games, including Super Mario 64, Mario Kart 64, and the two Zelda games.
