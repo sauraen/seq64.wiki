@@ -30,42 +30,55 @@ File extensions:
 
 ```
 Key            Value (default) Operation
-h, help, ?                     Displays this help message.
+h, help, ?                     Displays a help message briefly explaining all these commands.
 in, input      Rel path        Specifies input file.
 out, output    Rel path        Specifies output file.
 abi, game      String          Specifies ABI definition. An ABI XML file is
                                searched for that starts with or contains
-                               this string. E.g. "1", "zelda".
-dialect        String          Dialect for mus export. Must contain
-                               "community", "canon", or "old". Also
-                               must contain "music" or "sfx".
+                               this string. E.g. "1", "zelda". The ABI XML files
+                               are searched for in `../abi/*`, `../../abi/*`, etc.
+                               relative to the directory containing the seq64 executable.
+dialect        String          Dialect for mus export. This is a string which must contain
+                               "community", "canon", or "old", and also must contain 
+                               "music" or "sfx". E.g. "community,music" or "sfxcanon".
+                               This is ignored if the operation isn't mus export; in
+                               particular, dialect is not used for mus import.
 ```
 
 ### MIDI import options
 
 ```
 Key            Value (default) Operation
-pref           bool (true)     Read .pref file next to .mid
-smartloop      bool (true)     Loop body of music seq after intro
-reladdr        bool (false)    Use only rel addr commands
-mutebhv        int (0x20)      Mute Behavior bits (D3 20)
-mutescale      int (0x32)      Mute Scale vol multiplier (D5 32)
-mastervol      int (0x58)      If > 0, add master vol cmd
+pref           bool (true)     If songname.pref exists as a sibling file next to songname.mid,
+                               reads and loads preferences from this file (see below).
+smartloop      bool (true)     Add a jump command before the end of the sequence to jump to
+                               the start of the second tsec (after the intro) if there are at
+                               least two tsecs, otherwise to the beginning of the sequence.
+reladdr        bool (false)    Use only commands with relative addresses in the sequence
+                               structure. Mandatory for subsequences loaded with the loadseq
+                               command (i.e. Hyrule Field).
+mutebhv        int (0x20)      Mute Behavior bits (D3 20) as the first command of the seq hdr.
+mutescale      int (0x32)      Mute Scale volume multiplier (D5 32) as the second command.
+mastervol      int (0x58)      If > 0 and there is no master volume command in the MIDI,
+                               add a master volume cmd with this value.
 ```
 
 ### MIDI import optimizer options
 
 ```
 Key            Value (default) Operation
-usecalls       bool (true)     Optimize with calls
-callonlylayer  bool (false)    Calls only on note layers
-useloops       bool (true)     Optimize with loops
-delta_vel      int (5)         Merge if vel delta < this
-delta_gate     int (3)         Merge if gate delta < this
-delta_cc       int (1)         Merge if CC delta < this
-q_volpan_amp   int (2)         Quantize vol curves by
-q_pitch_amp    int (1)         Quantize pitch curves by
-q_other_amp    int (1)         Quantize CC curves by
+usecalls       bool (true)     Use calls for optimization.
+callonlylayer  bool (false)    Use calls only on note layers, not channels (for canon compatibility).
+useloops       bool (true)     Use loops for optimization.
+delta_vel      int (5)         Merge two note commands during optimization if their difference in
+                               velocity is less than this value.
+delta_gate     int (3)         Merge two note commands during optimization if their difference in
+                               gate length is less than this value.
+delta_cc       int (1)         Merge two CC commands during optimization if their difference in
+                               value is less than this value.
+q_volpan_amp   int (2)         Quantize monotonic volume curves by this value.
+q_pitch_amp    int (1)         Quantize monotonic pitch curves by this value.
+q_other_amp    int (1)         Quantize monotonic CC curves by this value.
 ```
 
 ### MIDI export options
@@ -73,5 +86,11 @@ q_other_amp    int (1)         Quantize CC curves by
 ```
 Key            Value (default) Operation
 ppqnmultiplier int (4)         Output MIDI PPQN = this times 48
-exportformat   str (original)  original, gm_ch10, gm_multi insts
+exportformat   str (original)  Can be "original", "gm_ch10", or "gm_multi". Whether and how to
+                               convert program numbers to General MIDI. Only "original" is
+                               currently supported in SEQ64 V2.0.
 ```
+
+### .pref file options
+
+See TODO.
