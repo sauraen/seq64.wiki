@@ -1,3 +1,5 @@
+# This is an old wiki page for SEQ64 V1.
+
 Quick Start Guide for SEQ64
 
 ## Exporting a MIDI from Super Mario 64
