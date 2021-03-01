@@ -1,3 +1,5 @@
+# This is an old wiki page for SEQ64 V1.
+
 ## Files Tab
 
 Load your ROM and the ROM Description File (RomDesc) with the appropriate menus. If you are starting on a ROM from scratch, I recommend you copy the RomDesc from another game, so you have a starting point for the sequence format.
