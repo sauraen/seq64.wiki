@@ -1,3 +1,5 @@
+# This is an old wiki page for SEQ64 V1.
+
 # Bank Editing
 
 Instruments in N64 games are organized into banks (also called instrument sets). Each bank contains the metadata (but not the raw sample data) for a set of instruments, which will be used together for one or more sequences. If you're importing a MIDI and there's an existing bank which contains all the instruments you need, just assign them to your channels using MIDI program change commands (the program numbers have to match the index of the instruments in the bank, not General MIDI program numbers). However, often your MIDI requires instruments from multiple original banks in the game. SEQ64 allows you to create a new bank combining these instruments, and also edit existing banks in the ROM.
