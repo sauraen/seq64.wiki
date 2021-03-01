@@ -1,4 +1,10 @@
-See the other Wiki pages in the box on the right.
+All of these pages are linked in the box to the right.
+
+* Building SEQ64 From Source
+* Integrating SEQ64 into your Romhack or Decomp
+* Command-Line API
+
+The following are pages about SEQ64 V1, but if you're using that version then you may be interested.
 
 * [QuickStart](https://github.com/sauraen/seq64/wiki/QuickStart): Quick Start Guide for exporting and importing MIDIs using SEQ64, using Super Mario 64 and Ocarina of Time as examples.
 * [Bank Editing](https://github.com/sauraen/seq64/wiki/Bank-Editing): Explanation of how to edit banks (instrument sets) with SEQ64.
