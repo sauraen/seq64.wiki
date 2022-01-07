@@ -18,7 +18,7 @@ For the GUI version, you will also need `libcurl` (`libcurl4-gnutls-dev`), `webk
 - `mkdir build`
 - `cd build`
 - `cmake ..`
-- `make -j8` (or however many cores your CPU has)
+- `make -j$(nproc)`
 - `./seq64_console` or `./seq64_gui_artefacts/RelWithDebInfo/seq64_gui`
 
 # Windows native
