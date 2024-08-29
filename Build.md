@@ -1,6 +1,6 @@
 # Any platform
 
-- `git clone https://github.com/sauraen/seq64`, or download the source tree using the GitHub web interface
+- `git clone --recurse-submodules https://github.com/sauraen/seq64`. Just downloading the zip file of the source code will not get you the Juce submodule.
 
 # Linux or WSL
 
