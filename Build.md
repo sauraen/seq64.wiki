@@ -10,7 +10,7 @@ Whether the GUI version is built or not is automatically detected based on wheth
 
 For WSL or Linux command-line version only, the only prerequisites are `build-essential` and modern CMake (>= 3.12) (which itself depends on `libssl-dev`). The version of CMake in the Debian repos is several years old, so you'll need to get CMake from [the official website](https://cmake.org).
 
-For the GUI version, you will also need `libcurl` (`libcurl4-gnutls-dev`), `webkit2gtk-4.0` (`libwebkit2gtk-4.0-dev`), `gtk+-x11-3.0` (`libgtk-3-dev`), `alsa` (`libasound2-dev`), and `freetype2` (`libfreetype6-dev`).
+For the GUI version, you will also need `libcurl` (`libcurl4-gnutls-dev`), `webkit2gtk-4.0` (`libwebkit2gtk-4.0-dev`), `gtk+-x11-3.0` (`libgtk-3-dev`), `alsa` (`libasound2-dev`), and `freetype2` (`libfreetype6-dev`). The build process also uses `xset` to detect that you are on desktop Linux rather than WSL to set the default for enabling/disabling the GUI, but you can manually override this with CMake options.
 
 ## Buildings
 
